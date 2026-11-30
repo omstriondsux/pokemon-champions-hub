@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T01:29:34.129Z",
+ "updatedAt": "2026-11-30T19:29:35.193Z",
  "source": "Pokémon Showdown public replays (highest rated)",
  "mode": "singles",
  "teams": [
@@ -1438,6 +1438,268 @@
       "spa": 32,
       "spd": 2,
       "spe": 32
+     }
+    }
+   ]
+  },
+  {
+   "id": "baxcalibur|glimmora|gyarados|hippowdon|lucario|rillaboom",
+   "mode": "singles",
+   "rating": 1478,
+   "date": "2026-11-30",
+   "replay": "gen9championsbssregmc-2721561310",
+   "seen": 1,
+   "setsFrom": "usage",
+   "members": [
+    {
+     "species": "Lucario",
+     "item": "Focus Sash",
+     "ability": "Inner Focus",
+     "alignment": "Timid",
+     "moves": [
+      "Nasty Plot",
+      "Dark Pulse",
+      "Final Gambit",
+      "Aura Sphere"
+     ],
+     "sp": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     }
+    },
+    {
+     "species": "Baxcalibur",
+     "item": "Focus Sash",
+     "ability": "Thermal Exchange",
+     "alignment": "Adamant",
+     "moves": [
+      "Ice Shard",
+      "Earthquake",
+      "Glaive Rush",
+      "Icicle Crash"
+     ],
+     "sp": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     }
+    },
+    {
+     "species": "Hippowdon",
+     "item": "Rocky Helmet",
+     "ability": "Sand Stream",
+     "alignment": "Impish",
+     "moves": [
+      "Earthquake",
+      "Yawn",
+      "Slack Off",
+      "Stealth Rock"
+     ],
+     "sp": {
+      "hp": 32,
+      "atk": 0,
+      "def": 32,
+      "spa": 0,
+      "spd": 2,
+      "spe": 0
+     }
+    },
+    {
+     "species": "Glimmora",
+     "item": "Focus Sash",
+     "ability": "Toxic Debris",
+     "alignment": "Timid",
+     "moves": [
+      "Sludge Wave",
+      "Earth Power",
+      "Power Gem",
+      "Stealth Rock"
+     ],
+     "sp": {
+      "hp": 1,
+      "atk": 0,
+      "def": 1,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     }
+    },
+    {
+     "species": "Gyarados",
+     "item": "Rocky Helmet",
+     "ability": "Intimidate",
+     "alignment": "Jolly",
+     "moves": [
+      "Power Whip",
+      "Avalanche",
+      "Earthquake",
+      "Taunt"
+     ],
+     "sp": {
+      "hp": 1,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 5,
+      "spe": 28
+     }
+    },
+    {
+     "species": "Rillaboom",
+     "item": "Miracle Seed",
+     "ability": "Grassy Surge",
+     "alignment": "Adamant",
+     "moves": [
+      "High Horsepower",
+      "U-turn",
+      "Grassy Glide",
+      "Drum Beating"
+     ],
+     "sp": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "blaziken|clefable|empoleon|hydreigon|sableye|starmie",
+   "mode": "singles",
+   "rating": 1478,
+   "date": "2026-11-30",
+   "replay": "gen9championsbssregmc-2721561310",
+   "seen": 1,
+   "setsFrom": "usage",
+   "members": [
+    {
+     "species": "Blaziken",
+     "item": "Focus Sash",
+     "ability": "Speed Boost",
+     "alignment": "Adamant",
+     "moves": [
+      "Close Combat",
+      "Flare Blitz",
+      "Detect",
+      "Swords Dance"
+     ],
+     "sp": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     }
+    },
+    {
+     "species": "Starmie",
+     "item": "Focus Sash",
+     "ability": "Natural Cure",
+     "alignment": "Timid",
+     "moves": [
+      "Psycho Cut",
+      "Ice Beam",
+      "Thunderbolt",
+      "Surf"
+     ],
+     "sp": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     }
+    },
+    {
+     "species": "Sableye",
+     "item": "Light Clay",
+     "ability": "Prankster",
+     "alignment": "Bold",
+     "moves": [
+      "Metal Burst",
+      "Recover",
+      "Will-O-Wisp",
+      "Light Screen"
+     ],
+     "sp": {
+      "hp": 32,
+      "atk": 0,
+      "def": 32,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     }
+    },
+    {
+     "species": "Hydreigon",
+     "item": "Choice Scarf",
+     "ability": "Levitate",
+     "alignment": "Modest",
+     "moves": [
+      "Dark Pulse",
+      "Draco Meteor",
+      "Flamethrower",
+      "U-turn"
+     ],
+     "sp": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     }
+    },
+    {
+     "species": "Empoleon",
+     "item": "Leftovers",
+     "ability": "Competitive",
+     "alignment": "Modest",
+     "moves": [
+      "Stealth Rock",
+      "Yawn",
+      "Roost",
+      "Ice Beam"
+     ],
+     "sp": {
+      "hp": 22,
+      "atk": 0,
+      "def": 22,
+      "spa": 0,
+      "spd": 22,
+      "spe": 0
+     }
+    },
+    {
+     "species": "Clefable",
+     "item": "Life Orb",
+     "ability": "Unaware",
+     "alignment": "Modest",
+     "moves": [
+      "Moonblast",
+      "Moonlight",
+      "Flamethrower",
+      "Thunderbolt"
+     ],
+     "sp": {
+      "hp": 10,
+      "atk": 0,
+      "def": 27,
+      "spa": 25,
+      "spd": 0,
+      "spe": 4
      }
     }
    ]
