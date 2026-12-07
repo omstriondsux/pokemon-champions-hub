@@ -22,3 +22,15 @@
 {"at":"2026-11-30T19:28:14.786Z","level":"info","mode":"doubles","cutoff":0,"month":"2026-10","battles":1649648,"species":336}
 {"at":"2026-11-30T19:28:15.532Z","level":"info","mode":"doubles","cutoff":1500,"month":"2026-10","battles":1649648,"species":323}
 {"at":"2026-11-30T19:28:16.138Z","level":"info","mode":"doubles","cutoff":1630,"month":"2026-10","battles":1649648,"species":287}
+{"at":"2026-12-07T19:53:07.278Z","level":"info","mode":"singles","cutoff":0,"month":"2026-10","battles":87848,"species":319}
+{"at":"2026-12-07T19:53:07.690Z","level":"info","mode":"singles","cutoff":1500,"month":"2026-10","battles":87848,"species":312}
+{"at":"2026-12-07T19:53:07.823Z","level":"info","mode":"singles","cutoff":1630,"month":"2026-10","battles":87848,"species":274}
+{"at":"2026-12-07T19:53:08.409Z","level":"info","mode":"doubles","cutoff":0,"month":"2026-10","battles":1649648,"species":336}
+{"at":"2026-12-07T19:53:09.061Z","level":"info","mode":"doubles","cutoff":1500,"month":"2026-10","battles":1649648,"species":323}
+{"at":"2026-12-07T19:53:09.655Z","level":"info","mode":"doubles","cutoff":1630,"month":"2026-10","battles":1649648,"species":287}
+{"at":"2026-12-07T19:53:09.840Z","level":"info","mode":"singles","cutoff":0,"month":"2026-11","battles":53645,"species":305}
+{"at":"2026-12-07T19:53:09.986Z","level":"info","mode":"singles","cutoff":1500,"month":"2026-11","battles":53645,"species":305}
+{"at":"2026-12-07T19:53:10.103Z","level":"info","mode":"singles","cutoff":1630,"month":"2026-11","battles":53645,"species":264}
+{"at":"2026-12-07T19:53:10.556Z","level":"info","mode":"doubles","cutoff":0,"month":"2026-11","battles":1063949,"species":338}
+{"at":"2026-12-07T19:53:11.036Z","level":"info","mode":"doubles","cutoff":1500,"month":"2026-11","battles":1063949,"species":326}
+{"at":"2026-12-07T19:53:11.542Z","level":"info","mode":"doubles","cutoff":1630,"month":"2026-11","battles":1063949,"species":292}
