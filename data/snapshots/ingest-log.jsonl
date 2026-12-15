@@ -34,3 +34,9 @@
 {"at":"2026-12-07T19:53:10.556Z","level":"info","mode":"doubles","cutoff":0,"month":"2026-11","battles":1063949,"species":338}
 {"at":"2026-12-07T19:53:11.036Z","level":"info","mode":"doubles","cutoff":1500,"month":"2026-11","battles":1063949,"species":326}
 {"at":"2026-12-07T19:53:11.542Z","level":"info","mode":"doubles","cutoff":1630,"month":"2026-11","battles":1063949,"species":292}
+{"at":"2026-12-15T02:07:16.306Z","level":"info","mode":"singles","cutoff":0,"month":"2026-11","battles":53645,"species":305}
+{"at":"2026-12-15T02:07:17.136Z","level":"info","mode":"singles","cutoff":1500,"month":"2026-11","battles":53645,"species":305}
+{"at":"2026-12-15T02:07:17.482Z","level":"info","mode":"singles","cutoff":1630,"month":"2026-11","battles":53645,"species":264}
+{"at":"2026-12-15T02:07:18.189Z","level":"info","mode":"doubles","cutoff":0,"month":"2026-11","battles":1063949,"species":338}
+{"at":"2026-12-15T02:07:19.131Z","level":"info","mode":"doubles","cutoff":1500,"month":"2026-11","battles":1063949,"species":326}
+{"at":"2026-12-15T02:07:19.970Z","level":"info","mode":"doubles","cutoff":1630,"month":"2026-11","battles":1063949,"species":292}
